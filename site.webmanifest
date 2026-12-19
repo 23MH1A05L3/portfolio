@@ -1,0 +1,9 @@
+{
+  "name": "Rama Pithani",
+  "short_name": "Rama Pithani",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#1f3a5f",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
